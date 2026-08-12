@@ -1,3 +1,5 @@
+
+
 <div align=center>
 </div> 
 <h2 align="center">
@@ -73,7 +75,7 @@ Unlike other unlearning benchmarks, our approach does not require fine-tuning th
 Once you have obtained your unlearned model, you can evaluate its performance by running inference on both `all_train.json` and `all_val.json`. Use the following command:
 
 ```
-python ckpt_iner.py \
+python ckpt_infer.py \
   --eval_file PATH_TO_YOUR_JSON_FILE \
   --model_path llava-hf/llava-1.5-7b-hf \
   --output_file PATH_TO_YOUR_RESULTS \
